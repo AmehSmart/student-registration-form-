@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="form-container">
+    <h1>Student Registration Form</h1>
+    <p class="subtitle">Please fill in your details below to register.</p>
+
+    <form action="#" method="post">
+
+      <!-- 1. Personal Information -->
+      <fieldset>
+        <legend>Personal Information</legend>
+
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Enter a password" required>
+        </div>
+
+        <div class="form-group">
+          <label for="age">Age</label>
+          <input type="number" id="age" name="age" min="1" max="120" placeholder="Enter your age">
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="e.g. 08012345678">
+        </div>
+
+        <div class="form-group">
+          <label for="dob">Date of Birth</label>
+          <input type="date" id="dob" name="dob">
+        </div>
+      </fieldset>
+
+      <!-- 2. Gender -->
+      <fieldset>
+        <legend>Gender</legend>
+
+        <div class="radio-group">
+          <input type="radio" id="genderMale" name="gender" value="male">
+          <label for="genderMale">Male</label>
+        </div>
+
+        <div class="radio-group">
+          <input type="radio" id="genderFemale" name="gender" value="female">
+          <label for="genderFemale">Female</label>
+        </div>
+      </fieldset>
+
+      <!-- 3. Course -->
+      <fieldset>
+        <legend>Course</legend>
+
+        <div class="form-group">
+          <label for="course">Select a Course</label>
+          <select id="course" name="course">
+            <option value="webDevelopment">Web Development</option>
+            <option value="graphicDesign">Graphic Design</option>
+            <option value="dataAnalysis">Data Analysis</option>
+            <option value="digitalMarketing">Digital Marketing</option>
+          </select>
+        </div>
+      </fieldset>
+
+      <!-- 4. Interests -->
+      <fieldset>
+        <legend>Interests</legend>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="interestCoding" name="interests" value="coding">
+          <label for="interestCoding">Coding</label>
+        </div>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="interestDesign" name="interests" value="design">
+          <label for="interestDesign">Design</label>
+        </div>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="interestBusiness" name="interests" value="business">
+          <label for="interestBusiness">Business</label>
+        </div>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="interestPhotography" name="interests" value="photography">
+          <label for="interestPhotography">Photography</label>
+        </div>
+      </fieldset>
+
+      <!-- 5. Other Information -->
+      <fieldset>
+        <legend>Other Information</legend>
+
+        <div class="form-group">
+          <label for="website">Website</label>
+          <input type="url" id="website" name="website" placeholder="https://example.com">
+        </div>
+
+        <div class="form-group">
+          <label for="profilePicture">Profile Picture</label>
+          <input type="file" id="profilePicture" name="profilePicture" accept="image/*">
+        </div>
+
+        <div class="form-group">
+          <label for="about">About Yourself</label>
+          <textarea id="about" name="about" rows="4" placeholder="Tell us a bit about yourself..."></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="skillLevel">Skill Level</label>
+          <input type="range" id="skillLevel" name="skillLevel" min="0" max="10" value="5">
+        </div>
+
+        <div class="form-group">
+          <label for="favoriteColor">Favorite Color</label>
+          <input type="color" id="favoriteColor" name="favoriteColor" value="#4a90d9">
+        </div>
+      </fieldset>
+
+      <!-- 6. Agreement -->
+      <fieldset>
+        <legend>Agreement</legend>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="agreeTerms" name="agreeTerms" required>
+          <label for="agreeTerms">I agree to the terms and conditions</label>
+        </div>
+      </fieldset>
+
+      <!-- 7. Buttons -->
+      <div class="button-group">
+        <button type="submit" class="btn-submit">Submit</button>
+        <button type="reset" class="btn-reset">Reset</button>
+      </div>
+
+    </form>
+  </div>
+
+</body>
+</html>
